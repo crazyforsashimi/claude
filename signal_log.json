@@ -2875,7 +2875,7 @@
   ],
   "fwd5": 0.0231,
   "fwd10": 0.0105,
-  "fwd20": null
+  "fwd20": 0.0651
  },
  {
   "date": "2026-11-02",
@@ -2890,7 +2890,7 @@
   ],
   "fwd5": -0.1172,
   "fwd10": -0.2308,
-  "fwd20": null
+  "fwd20": -0.2259
  },
  {
   "date": "2026-11-02",
@@ -2905,7 +2905,7 @@
   ],
   "fwd5": 0.2189,
   "fwd10": 0.0169,
-  "fwd20": null
+  "fwd20": -0.0473
  },
  {
   "date": "2026-11-02",
@@ -2920,7 +2920,7 @@
   ],
   "fwd5": 0.0092,
   "fwd10": -0.0201,
-  "fwd20": null
+  "fwd20": 0.0389
  },
  {
   "date": "2026-11-02",
@@ -2936,7 +2936,7 @@
   ],
   "fwd5": -0.0199,
   "fwd10": -0.0675,
-  "fwd20": null
+  "fwd20": -0.0344
  },
  {
   "date": "2026-11-03",
@@ -2952,7 +2952,7 @@
   ],
   "fwd5": 0.0159,
   "fwd10": -0.0044,
-  "fwd20": null
+  "fwd20": 0.0359
  },
  {
   "date": "2026-11-03",
@@ -2967,7 +2967,7 @@
   ],
   "fwd5": 0.1335,
   "fwd10": -0.0196,
-  "fwd20": null
+  "fwd20": -0.083
  },
  {
   "date": "2026-11-03",
@@ -2982,7 +2982,7 @@
   ],
   "fwd5": -0.0229,
   "fwd10": -0.0841,
-  "fwd20": null
+  "fwd20": 0.0072
  },
  {
   "date": "2026-11-03",
@@ -2998,7 +2998,7 @@
   ],
   "fwd5": -0.0762,
   "fwd10": -0.0979,
-  "fwd20": null
+  "fwd20": -0.0626
  },
  {
   "date": "2026-11-03",
@@ -3014,7 +3014,7 @@
   ],
   "fwd5": -0.071,
   "fwd10": -0.0928,
-  "fwd20": null
+  "fwd20": -0.0573
  },
  {
   "date": "2026-11-04",
@@ -3751,7 +3751,7 @@
    "2y:boll_b"
   ],
   "fwd5": -0.0087,
-  "fwd10": null,
+  "fwd10": 0.0541,
   "fwd20": null
  },
  {
@@ -3767,7 +3767,7 @@
    "2y:boll_s"
   ],
   "fwd5": 0.0602,
-  "fwd10": null,
+  "fwd10": 0.0064,
   "fwd20": null
  },
  {
@@ -3782,7 +3782,7 @@
    "2y:boll_s"
   ],
   "fwd5": -0.1133,
-  "fwd10": null,
+  "fwd10": -0.0631,
   "fwd20": null
  },
  {
@@ -3797,7 +3797,7 @@
    "2y:boll_b"
   ],
   "fwd5": -0.0191,
-  "fwd10": null,
+  "fwd10": 0.014,
   "fwd20": null
  },
  {
@@ -3813,7 +3813,7 @@
    "2y:boll_b"
   ],
   "fwd5": -0.0089,
-  "fwd10": null,
+  "fwd10": 0.0514,
   "fwd20": null
  },
  {
@@ -3828,7 +3828,7 @@
    "5y:boll_b"
   ],
   "fwd5": -0.0399,
-  "fwd10": null,
+  "fwd10": 0.0355,
   "fwd20": null
  },
  {
@@ -3843,7 +3843,7 @@
    "2y:boll_b"
   ],
   "fwd5": -0.0044,
-  "fwd10": null,
+  "fwd10": 0.0405,
   "fwd20": null
  },
  {
@@ -3859,7 +3859,7 @@
    "2y:boll_s"
   ],
   "fwd5": 0.0125,
-  "fwd10": null,
+  "fwd10": -0.0113,
   "fwd20": null
  },
  {
@@ -3874,7 +3874,7 @@
    "2y:boll_b"
   ],
   "fwd5": -0.0279,
-  "fwd10": null,
+  "fwd10": 0.0317,
   "fwd20": null
  },
  {
@@ -3889,7 +3889,7 @@
    "2y:boll_s"
   ],
   "fwd5": -0.1097,
-  "fwd10": null,
+  "fwd10": -0.0646,
   "fwd20": null
  },
  {
@@ -3904,7 +3904,7 @@
    "2y:boll_b"
   ],
   "fwd5": -0.0931,
-  "fwd10": null,
+  "fwd10": 0.0356,
   "fwd20": null
  },
  {
@@ -3919,7 +3919,7 @@
    "2y:boll_b"
   ],
   "fwd5": -0.0021,
-  "fwd10": null,
+  "fwd10": 0.0997,
   "fwd20": null
  },
  {
@@ -3934,7 +3934,7 @@
    "5y:boll_b"
   ],
   "fwd5": -0.0415,
-  "fwd10": null,
+  "fwd10": 0.0392,
   "fwd20": null
  },
  {
@@ -3949,7 +3949,7 @@
    "2y:boll_b"
   ],
   "fwd5": -0.024,
-  "fwd10": null,
+  "fwd10": 0.0191,
   "fwd20": null
  },
  {
@@ -3965,7 +3965,7 @@
    "2y:boll_b"
   ],
   "fwd5": -0.0506,
-  "fwd10": null,
+  "fwd10": 0.055,
   "fwd20": null
  },
  {
@@ -4578,7 +4578,7 @@
   "slots": [
    "5y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": -0.0508,
   "fwd10": null,
   "fwd20": null
  },
@@ -4593,7 +4593,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0405,
   "fwd10": null,
   "fwd20": null
  },
@@ -4608,7 +4608,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0235,
   "fwd10": null,
   "fwd20": null
  },
@@ -4623,7 +4623,7 @@
   "slots": [
    "2y:boll_s"
   ],
-  "fwd5": null,
+  "fwd5": 0.0566,
   "fwd10": null,
   "fwd20": null
  },
@@ -4639,7 +4639,7 @@
    "5y:boll_b",
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0576,
   "fwd10": null,
   "fwd20": null
  },
@@ -4654,7 +4654,7 @@
   "slots": [
    "5y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0786,
   "fwd10": null,
   "fwd20": null
  },
@@ -4669,7 +4669,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0292,
   "fwd10": null,
   "fwd20": null
  },
@@ -4684,7 +4684,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0451,
   "fwd10": null,
   "fwd20": null
  },
@@ -4700,7 +4700,7 @@
    "5y:boll_s",
    "2y:boll_s"
   ],
-  "fwd5": null,
+  "fwd5": -0.0236,
   "fwd10": null,
   "fwd20": null
  },
@@ -4715,7 +4715,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0613,
   "fwd10": null,
   "fwd20": null
  },
@@ -4730,7 +4730,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0252,
   "fwd10": null,
   "fwd20": null
  },
@@ -4745,7 +4745,7 @@
   "slots": [
    "2y:boll_s"
   ],
-  "fwd5": null,
+  "fwd5": 0.0507,
   "fwd10": null,
   "fwd20": null
  },
@@ -4760,7 +4760,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.142,
   "fwd10": null,
   "fwd20": null
  },
@@ -4776,7 +4776,7 @@
    "5y:boll_b",
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.1112,
   "fwd10": null,
   "fwd20": null
  },
@@ -4791,7 +4791,7 @@
   "slots": [
    "5y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0842,
   "fwd10": null,
   "fwd20": null
  },
@@ -4807,7 +4807,7 @@
    "5y:boll_b",
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0508,
   "fwd10": null,
   "fwd20": null
  },
@@ -4822,7 +4822,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0355,
   "fwd10": null,
   "fwd20": null
  },
@@ -4837,7 +4837,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0441,
   "fwd10": null,
   "fwd20": null
  },
@@ -5202,6 +5202,22 @@
   "entry_close": 572.28,
   "slots": [
    "5y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-02",
+  "ticker": "NVDA",
+  "name": "英伟达",
+  "level": "强买入",
+  "signal": "破200日布林",
+  "window": "5年+2年",
+  "entry_close": 151.72,
+  "slots": [
+   "5y:boll_s",
+   "2y:boll_s"
   ],
   "fwd5": null,
   "fwd10": null,
