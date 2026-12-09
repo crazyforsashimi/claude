@@ -3506,7 +3506,7 @@
   ],
   "fwd5": -0.0124,
   "fwd10": -0.021,
-  "fwd20": null
+  "fwd20": -0.0125
  },
  {
   "date": "2026-11-09",
@@ -3522,7 +3522,7 @@
   ],
   "fwd5": -0.1287,
   "fwd10": -0.0762,
-  "fwd20": null
+  "fwd20": -0.2732
  },
  {
   "date": "2026-11-09",
@@ -3537,7 +3537,7 @@
   ],
   "fwd5": -0.0161,
   "fwd10": -0.035,
-  "fwd20": null
+  "fwd20": -0.093
  },
  {
   "date": "2026-11-09",
@@ -3552,7 +3552,7 @@
   ],
   "fwd5": -0.0486,
   "fwd10": -0.0866,
-  "fwd20": null
+  "fwd20": -0.0592
  },
  {
   "date": "2026-11-10",
@@ -4579,7 +4579,7 @@
    "5y:boll_b"
   ],
   "fwd5": -0.0508,
-  "fwd10": null,
+  "fwd10": -0.2132,
   "fwd20": null
  },
  {
@@ -4594,7 +4594,7 @@
    "2y:boll_b"
   ],
   "fwd5": 0.0405,
-  "fwd10": null,
+  "fwd10": -0.0714,
   "fwd20": null
  },
  {
@@ -4609,7 +4609,7 @@
    "2y:boll_b"
   ],
   "fwd5": 0.0235,
-  "fwd10": null,
+  "fwd10": -0.0162,
   "fwd20": null
  },
  {
@@ -4624,7 +4624,7 @@
    "2y:boll_s"
   ],
   "fwd5": 0.0566,
-  "fwd10": null,
+  "fwd10": -0.1131,
   "fwd20": null
  },
  {
@@ -4640,7 +4640,7 @@
    "2y:boll_b"
   ],
   "fwd5": 0.0576,
-  "fwd10": null,
+  "fwd10": 0.058,
   "fwd20": null
  },
  {
@@ -4655,7 +4655,7 @@
    "5y:boll_b"
   ],
   "fwd5": 0.0786,
-  "fwd10": null,
+  "fwd10": 0.0299,
   "fwd20": null
  },
  {
@@ -4670,7 +4670,7 @@
    "2y:boll_b"
   ],
   "fwd5": 0.0292,
-  "fwd10": null,
+  "fwd10": -0.002,
   "fwd20": null
  },
  {
@@ -5339,6 +5339,82 @@
   "signal": "破150日布林",
   "window": "2年",
   "entry_close": 644.16,
+  "slots": [
+   "2y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "NVDA",
+  "name": "英伟达",
+  "level": "强买入",
+  "signal": "破200日布林",
+  "window": "5年+2年",
+  "entry_close": 129.86,
+  "slots": [
+   "5y:boll_s",
+   "2y:boll_s"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "TSM",
+  "name": "台积电",
+  "level": "买入",
+  "signal": "破150日布林",
+  "window": "2年",
+  "entry_close": 337.64,
+  "slots": [
+   "2y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "JPM",
+  "name": "摩根大通",
+  "level": "买入",
+  "signal": "破50日布林",
+  "window": "2年",
+  "entry_close": 311.53,
+  "slots": [
+   "2y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "LEU",
+  "name": "Centrus",
+  "level": "强买入",
+  "signal": "破150日布林",
+  "window": "2年",
+  "entry_close": 76.99,
+  "slots": [
+   "2y:boll_s"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-08",
+  "ticker": "QQQ",
+  "name": "纳指100",
+  "level": "买入",
+  "signal": "破150日布林",
+  "window": "2年",
+  "entry_close": 649.73,
   "slots": [
    "2y:boll_b"
   ],
