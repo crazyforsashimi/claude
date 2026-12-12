@@ -3691,7 +3691,7 @@
   ],
   "fwd5": -0.1022,
   "fwd10": -0.0895,
-  "fwd20": null
+  "fwd20": -0.2284
  },
  {
   "date": "2026-11-12",
@@ -3706,7 +3706,7 @@
   ],
   "fwd5": -0.1058,
   "fwd10": -0.0719,
-  "fwd20": null
+  "fwd20": -0.1244
  },
  {
   "date": "2026-11-13",
@@ -5066,7 +5066,7 @@
    "2y:boll_b"
   ],
   "fwd5": 0.0379,
-  "fwd10": null,
+  "fwd10": -0.0222,
   "fwd20": null
  },
  {
@@ -5082,7 +5082,7 @@
    "2y:boll_s"
   ],
   "fwd5": -0.0776,
-  "fwd10": null,
+  "fwd10": -0.1526,
   "fwd20": null
  },
  {
@@ -5097,7 +5097,7 @@
    "2y:boll_b"
   ],
   "fwd5": 0.0143,
-  "fwd10": null,
+  "fwd10": -0.0633,
   "fwd20": null
  },
  {
@@ -5112,7 +5112,7 @@
    "2y:boll_s"
   ],
   "fwd5": -0.0226,
-  "fwd10": null,
+  "fwd10": -0.1696,
   "fwd20": null
  },
  {
@@ -5127,7 +5127,7 @@
    "2y:boll_b"
   ],
   "fwd5": 0.1239,
-  "fwd10": null,
+  "fwd10": 0.1697,
   "fwd20": null
  },
  {
@@ -5143,7 +5143,7 @@
    "2y:boll_b"
   ],
   "fwd5": 0.0522,
-  "fwd10": null,
+  "fwd10": 0.0228,
   "fwd20": null
  },
  {
@@ -5158,7 +5158,7 @@
    "5y:boll_b"
   ],
   "fwd5": 0.044,
-  "fwd10": null,
+  "fwd10": -0.0565,
   "fwd20": null
  },
  {
@@ -5173,7 +5173,7 @@
    "2y:boll_b"
   ],
   "fwd5": 0.0053,
-  "fwd10": null,
+  "fwd10": -0.016,
   "fwd20": null
  },
  {
@@ -5250,7 +5250,7 @@
   "slots": [
    "2y:rsi_b"
   ],
-  "fwd5": null,
+  "fwd5": -0.0224,
   "fwd10": null,
   "fwd20": null
  },
@@ -5266,7 +5266,7 @@
    "5y:boll_s",
    "2y:boll_s"
   ],
-  "fwd5": null,
+  "fwd5": -0.0813,
   "fwd10": null,
   "fwd20": null
  },
@@ -5281,7 +5281,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": -0.0766,
   "fwd10": null,
   "fwd20": null
  },
@@ -5582,6 +5582,143 @@
   "signal": "破150日布林",
   "window": "2年",
   "entry_close": 703.5,
+  "slots": [
+   "2y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "NVDA",
+  "name": "英伟达",
+  "level": "强买入",
+  "signal": "破200日布林",
+  "window": "5年+2年",
+  "entry_close": 127.53,
+  "slots": [
+   "5y:boll_s",
+   "2y:boll_s"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "TSM",
+  "name": "台积电",
+  "level": "买入",
+  "signal": "破150日布林",
+  "window": "2年",
+  "entry_close": 330.97,
+  "slots": [
+   "2y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "JPM",
+  "name": "摩根大通",
+  "level": "买入",
+  "signal": "破50日布林",
+  "window": "2年",
+  "entry_close": 302.9,
+  "slots": [
+   "2y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "CEG",
+  "name": "星座能源",
+  "level": "强买入",
+  "signal": "破200日布林",
+  "window": "5年+2年",
+  "entry_close": 225.93,
+  "slots": [
+   "5y:boll_s",
+   "2y:boll_s"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "LEU",
+  "name": "Centrus",
+  "level": "强买入",
+  "signal": "破150日布林",
+  "window": "2年",
+  "entry_close": 70.94,
+  "slots": [
+   "2y:boll_s"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "CAT",
+  "name": "卡特彼勒",
+  "level": "买入",
+  "signal": "破200日布林",
+  "window": "5年",
+  "entry_close": 530.0,
+  "slots": [
+   "5y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "QQQ",
+  "name": "纳指100",
+  "level": "买入",
+  "signal": "破150日布林",
+  "window": "2年",
+  "entry_close": 640.57,
+  "slots": [
+   "2y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "SPY",
+  "name": "标普500",
+  "level": "买入",
+  "signal": "破150日布林",
+  "window": "2年",
+  "entry_close": 705.29,
+  "slots": [
+   "2y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "XLU",
+  "name": "公用事业ETF",
+  "level": "买入",
+  "signal": "破20日布林",
+  "window": "2年",
+  "entry_close": 41.81,
   "slots": [
    "2y:boll_b"
   ],
