@@ -3722,7 +3722,7 @@
   ],
   "fwd5": -0.1569,
   "fwd10": -0.0521,
-  "fwd20": null
+  "fwd20": -0.2319
  },
  {
   "date": "2026-11-13",
@@ -3737,7 +3737,7 @@
   ],
   "fwd5": -0.1294,
   "fwd10": -0.0372,
-  "fwd20": null
+  "fwd20": -0.1046
  },
  {
   "date": "2026-11-16",
@@ -3752,7 +3752,7 @@
   ],
   "fwd5": -0.0087,
   "fwd10": 0.0541,
-  "fwd20": null
+  "fwd20": -0.0774
  },
  {
   "date": "2026-11-16",
@@ -3768,7 +3768,7 @@
   ],
   "fwd5": 0.0602,
   "fwd10": 0.0064,
-  "fwd20": null
+  "fwd20": -0.2342
  },
  {
   "date": "2026-11-16",
@@ -3783,7 +3783,7 @@
   ],
   "fwd5": -0.1133,
   "fwd10": -0.0631,
-  "fwd20": null
+  "fwd20": -0.2873
  },
  {
   "date": "2026-11-16",
@@ -3798,7 +3798,7 @@
   ],
   "fwd5": -0.0191,
   "fwd10": 0.014,
-  "fwd20": null
+  "fwd20": 0.0302
  },
  {
   "date": "2026-11-16",
@@ -3814,7 +3814,7 @@
   ],
   "fwd5": -0.0089,
   "fwd10": 0.0514,
-  "fwd20": null
+  "fwd20": -0.0751
  },
  {
   "date": "2026-11-16",
@@ -3829,7 +3829,7 @@
   ],
   "fwd5": -0.0399,
   "fwd10": 0.0355,
-  "fwd20": null
+  "fwd20": -0.0725
  },
  {
   "date": "2026-11-17",
@@ -5189,7 +5189,7 @@
    "2y:boll_s"
   ],
   "fwd5": -0.1421,
-  "fwd10": null,
+  "fwd10": -0.1896,
   "fwd20": null
  },
  {
@@ -5204,7 +5204,7 @@
    "5y:boll_b"
   ],
   "fwd5": -0.015,
-  "fwd10": null,
+  "fwd10": -0.07,
   "fwd20": null
  },
  {
@@ -5297,7 +5297,7 @@
    "5y:boll_s",
    "2y:boll_s"
   ],
-  "fwd5": null,
+  "fwd5": -0.0554,
   "fwd10": null,
   "fwd20": null
  },
@@ -5312,7 +5312,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": -0.0516,
   "fwd10": null,
   "fwd20": null
  },
@@ -5327,7 +5327,7 @@
   "slots": [
    "2y:boll_s"
   ],
-  "fwd5": null,
+  "fwd5": -0.0409,
   "fwd10": null,
   "fwd20": null
  },
@@ -5342,7 +5342,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": -0.0192,
   "fwd10": null,
   "fwd20": null
  },
@@ -5358,7 +5358,7 @@
    "5y:boll_s",
    "2y:boll_s"
   ],
-  "fwd5": null,
+  "fwd5": -0.0819,
   "fwd10": null,
   "fwd20": null
  },
@@ -5373,7 +5373,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": -0.0599,
   "fwd10": null,
   "fwd20": null
  },
@@ -5388,7 +5388,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": -0.0678,
   "fwd10": null,
   "fwd20": null
  },
@@ -5403,7 +5403,7 @@
   "slots": [
    "2y:boll_s"
   ],
-  "fwd5": null,
+  "fwd5": -0.0938,
   "fwd10": null,
   "fwd20": null
  },
@@ -5418,7 +5418,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": -0.0357,
   "fwd10": null,
   "fwd20": null
  },
@@ -5719,6 +5719,158 @@
   "signal": "破20日布林",
   "window": "2年",
   "entry_close": 41.81,
+  "slots": [
+   "2y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-15",
+  "ticker": "MSFT",
+  "name": "微软",
+  "level": "买入",
+  "signal": "RSI(14)<30",
+  "window": "2年",
+  "entry_close": 422.28,
+  "slots": [
+   "2y:rsi_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-15",
+  "ticker": "GOOGL",
+  "name": "谷歌",
+  "level": "强买入",
+  "signal": "破200日布林",
+  "window": "2年",
+  "entry_close": 262.57,
+  "slots": [
+   "2y:boll_s"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-15",
+  "ticker": "NVDA",
+  "name": "英伟达",
+  "level": "强买入",
+  "signal": "破200日布林",
+  "window": "5年+2年",
+  "entry_close": 119.22,
+  "slots": [
+   "5y:boll_s",
+   "2y:boll_s"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-15",
+  "ticker": "TSM",
+  "name": "台积电",
+  "level": "强买入",
+  "signal": "破200日布林",
+  "window": "2年",
+  "entry_close": 317.41,
+  "slots": [
+   "2y:boll_s"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-15",
+  "ticker": "JPM",
+  "name": "摩根大通",
+  "level": "强买入",
+  "signal": "RSI(14)<28",
+  "window": "5年+2年",
+  "entry_close": 290.41,
+  "slots": [
+   "5y:rsi_s",
+   "2y:rsi_s"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-15",
+  "ticker": "LEU",
+  "name": "Centrus",
+  "level": "强买入",
+  "signal": "破150日布林",
+  "window": "2年",
+  "entry_close": 69.77,
+  "slots": [
+   "2y:boll_s"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-15",
+  "ticker": "CAT",
+  "name": "卡特彼勒",
+  "level": "买入",
+  "signal": "破200日布林",
+  "window": "5年",
+  "entry_close": 528.5,
+  "slots": [
+   "5y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-15",
+  "ticker": "MS",
+  "name": "摩根士丹利",
+  "level": "买入",
+  "signal": "破100日布林",
+  "window": "2年",
+  "entry_close": 158.24,
+  "slots": [
+   "2y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-15",
+  "ticker": "QQQ",
+  "name": "纳指100",
+  "level": "买入",
+  "signal": "破150日布林",
+  "window": "2年",
+  "entry_close": 626.53,
+  "slots": [
+   "2y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-15",
+  "ticker": "SPY",
+  "name": "标普500",
+  "level": "买入",
+  "signal": "破150日布林",
+  "window": "2年",
+  "entry_close": 688.57,
   "slots": [
    "2y:boll_b"
   ],
