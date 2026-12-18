@@ -3981,7 +3981,7 @@
   ],
   "fwd5": -0.0387,
   "fwd10": 0.0304,
-  "fwd20": null
+  "fwd20": -0.0113
  },
  {
   "date": "2026-11-18",
@@ -3997,7 +3997,7 @@
   ],
   "fwd5": -0.0224,
   "fwd10": -0.0063,
-  "fwd20": null
+  "fwd20": -0.0908
  },
  {
   "date": "2026-11-18",
@@ -4012,7 +4012,7 @@
   ],
   "fwd5": -0.0493,
   "fwd10": 0.0473,
-  "fwd20": null
+  "fwd20": -0.0056
  },
  {
   "date": "2026-11-18",
@@ -4027,7 +4027,7 @@
   ],
   "fwd5": -0.092,
   "fwd10": -0.0109,
-  "fwd20": null
+  "fwd20": -0.1941
  },
  {
   "date": "2026-11-18",
@@ -4042,7 +4042,7 @@
   ],
   "fwd5": -0.1432,
   "fwd10": 0.0932,
-  "fwd20": null
+  "fwd20": 0.235
  },
  {
   "date": "2026-11-18",
@@ -4058,7 +4058,7 @@
   ],
   "fwd5": -0.0435,
   "fwd10": 0.0548,
-  "fwd20": null
+  "fwd20": 0.0689
  },
  {
   "date": "2026-11-18",
@@ -4074,7 +4074,7 @@
   ],
   "fwd5": -0.025,
   "fwd10": 0.0709,
-  "fwd20": null
+  "fwd20": 0.0233
  },
  {
   "date": "2026-11-18",
@@ -4089,7 +4089,7 @@
   ],
   "fwd5": -0.0206,
   "fwd10": -0.0099,
-  "fwd20": null
+  "fwd20": -0.0716
  },
  {
   "date": "2026-11-19",
@@ -5236,7 +5236,7 @@
    "2y:boll_s"
   ],
   "fwd5": -0.166,
-  "fwd10": null,
+  "fwd10": -0.085,
   "fwd20": null
  },
  {
@@ -5465,7 +5465,7 @@
    "5y:boll_s",
    "2y:boll_s"
   ],
-  "fwd5": null,
+  "fwd5": 0.0972,
   "fwd10": null,
   "fwd20": null
  },
@@ -5480,7 +5480,7 @@
   "slots": [
    "2y:boll_s"
   ],
-  "fwd5": null,
+  "fwd5": 0.1012,
   "fwd10": null,
   "fwd20": null
  },
@@ -5495,7 +5495,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": -0.0075,
   "fwd10": null,
   "fwd20": null
  },
@@ -5510,7 +5510,7 @@
   "slots": [
    "5y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.1496,
   "fwd10": null,
   "fwd20": null
  },
@@ -5525,7 +5525,7 @@
   "slots": [
    "2y:boll_s"
   ],
-  "fwd5": null,
+  "fwd5": -0.0019,
   "fwd10": null,
   "fwd20": null
  },
@@ -5540,7 +5540,7 @@
   "slots": [
    "5y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0744,
   "fwd10": null,
   "fwd20": null
  },
@@ -5555,7 +5555,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0334,
   "fwd10": null,
   "fwd20": null
  },
@@ -5570,7 +5570,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.055,
   "fwd10": null,
   "fwd20": null
  },
@@ -5585,7 +5585,7 @@
   "slots": [
    "2y:boll_b"
   ],
-  "fwd5": null,
+  "fwd5": 0.0222,
   "fwd10": null,
   "fwd20": null
  },
@@ -5980,6 +5980,22 @@
   "entry_close": 696.15,
   "slots": [
    "2y:boll_b"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-17",
+  "ticker": "NVDA",
+  "name": "英伟达",
+  "level": "强买入",
+  "signal": "破200日布林",
+  "window": "5年+2年",
+  "entry_close": 137.77,
+  "slots": [
+   "5y:boll_s",
+   "2y:boll_s"
   ],
   "fwd5": null,
   "fwd10": null,
