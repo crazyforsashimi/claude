@@ -5221,7 +5221,7 @@
   ],
   "fwd5": -0.1246,
   "fwd10": -0.1875,
-  "fwd20": null
+  "fwd20": -0.1112
  },
  {
   "date": "2026-12-03",
@@ -5890,7 +5890,7 @@
    "2y:rsi_b"
   ],
   "fwd5": 0.0898,
-  "fwd10": null,
+  "fwd10": 0.0829,
   "fwd20": null
  },
  {
@@ -5906,7 +5906,7 @@
    "2y:boll_s"
   ],
   "fwd5": 0.1422,
-  "fwd10": null,
+  "fwd10": 0.0939,
   "fwd20": null
  },
  {
@@ -5921,7 +5921,7 @@
    "2y:boll_b"
   ],
   "fwd5": 0.0493,
-  "fwd10": null,
+  "fwd10": 0.0171,
   "fwd20": null
  },
  {
@@ -5937,7 +5937,7 @@
    "2y:rsi_s"
   ],
   "fwd5": 0.0581,
-  "fwd10": null,
+  "fwd10": 0.0455,
   "fwd20": null
  },
  {
@@ -5952,7 +5952,7 @@
    "2y:boll_s"
   ],
   "fwd5": 0.1487,
-  "fwd10": null,
+  "fwd10": 0.0954,
   "fwd20": null
  },
  {
@@ -5967,7 +5967,7 @@
    "2y:boll_b"
   ],
   "fwd5": 0.06,
-  "fwd10": null,
+  "fwd10": 0.0369,
   "fwd20": null
  },
  {
@@ -5982,7 +5982,7 @@
    "2y:boll_b"
   ],
   "fwd5": 0.055,
-  "fwd10": null,
+  "fwd10": 0.0392,
   "fwd20": null
  },
  {
@@ -6061,7 +6061,7 @@
    "5y:boll_s",
    "2y:boll_s"
   ],
-  "fwd5": null,
+  "fwd5": -0.0423,
   "fwd10": null,
   "fwd20": null
  },
@@ -6073,6 +6073,22 @@
   "signal": "破200日布林",
   "window": "5年+2年",
   "entry_close": 136.67,
+  "slots": [
+   "5y:boll_s",
+   "2y:boll_s"
+  ],
+  "fwd5": null,
+  "fwd10": null,
+  "fwd20": null
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "NVDA",
+  "name": "英伟达",
+  "level": "强买入",
+  "signal": "破200日布林",
+  "window": "5年+2年",
+  "entry_close": 134.85,
   "slots": [
    "5y:boll_s",
    "2y:boll_s"
